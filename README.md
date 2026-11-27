@@ -2,7 +2,7 @@
 
 <!-- Animated Typing Header -->
 <a href="https://github.com/fiza-arif">
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=28&duration=3000&pause=1000&color=67DCE4&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Fiza+Arif+%F0%9F%91%8B;Founder+%40+Tech+It+Community+%F0%9F%9A%80;AI+%26+Full-Stack+Web+Developer+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=28&duration=3000&pause=1000&color=67DCE4&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Fiza+Arif+%F0%9F%91%8B;Founder+%40+Tech+IT+Community+%F0%9F%9A%80;AI+%26+Software+Developer+%E2%9C%A8" alt="Typing SVG" />
 </a>
 
 ### **Personal Digital Web Card & Client Link Hub**
@@ -67,7 +67,7 @@ fiza-arif-web-card/
 ## 🚀 Quick Start
 
 # Clone this repository
-git clone [https://github.com/your-username/fiza-arif-web-card.git](https://github.com/your-username/fiza-arif-web-card.git)
+git clone [https://github.com/your-username/fiza-arif-web-card.git](https://github.com/Fiza-hub139/fiza-arif-card.git)
 
 ## 🤝 Let's Connect & Build Together
 <p>Designed & built with precision by Fiza Arif · © 2026 Tech It Community</p>
